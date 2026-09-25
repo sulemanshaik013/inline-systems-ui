@@ -1,4 +1,13 @@
 import type { Metadata } from "next";
+import { Hero } from "@/components/hero/Hero";
+import { CTASection } from "@/components/sections/CTASection";
+import {
+  ArchitectureSection,
+  CapabilitiesSection,
+  EcosystemSection,
+  IndustriesSection,
+  WhySection,
+} from "@/components/sections/HomeSections";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -7,11 +16,14 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <section className="section">
-      <div className="container-page">
-        <h1 className="text-display">{site.tagline}</h1>
-        <p className="mt-6 max-w-2xl text-lg text-muted">{site.description}</p>
-      </div>
-    </section>
+    <>
+      <Hero />
+      <CapabilitiesSection />
+      <ArchitectureSection />
+      <WhySection />
+      <IndustriesSection />
+      <EcosystemSection />
+      <CTASection />
+    </>
   );
 }
