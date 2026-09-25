@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/hero/Hero";
+import { ClientMarquee } from "@/components/sections/ClientLogos";
 import { CTASection } from "@/components/sections/CTASection";
 import {
   ArchitectureSection,
@@ -18,6 +19,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <ClientMarquee />
       <CapabilitiesSection />
       <ArchitectureSection />
       <WhySection />

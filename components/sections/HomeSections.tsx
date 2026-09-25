@@ -9,6 +9,7 @@ import { capabilities, differentiators } from "@/data/home";
 import { industries } from "@/data/industries";
 import { partnerCategories } from "@/data/partners";
 import { ArchitectureDiagram } from "./ArchitectureDiagram";
+import { Credentials } from "./Credentials";
 import { PartnerGrid } from "./PartnerGrid";
 import { SectionHeading } from "./SectionHeading";
 
@@ -77,6 +78,9 @@ export function WhySection() {
               About Inline Systems
               <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
+          </Reveal>
+          <Reveal delay={180} className="mt-10">
+            <Credentials compact />
           </Reveal>
         </div>
         <ul className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:col-span-7 lg:pt-4">
