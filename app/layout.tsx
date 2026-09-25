@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Sora } from "next/font/google";
+import { RevealObserver } from "@/components/animations/RevealObserver";
+import { Footer } from "@/components/footer/Footer";
+import { Navbar } from "@/components/navigation/Navbar";
 import { ogImage } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -67,9 +70,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         />
       </head>
       <body>
+        <Navbar />
         <main id="main" tabIndex={-1} className="outline-none">
           {children}
         </main>
+        <Footer />
+        <RevealObserver />
       </body>
     </html>
   );
